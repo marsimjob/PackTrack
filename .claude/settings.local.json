@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts build 2>&1 | tail -20)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts start 2>&1 | head -10)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts build 2>&1 | tail -15)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts start 2>&1 | head -15)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion 2>&1 | tail -5)",
+      "Bash(netstat -ano | grep -i \"3000\" | head -5)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && PORT=3000 npx react-scripts start 2>&1)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npm ls @chakra-ui/react 2>&1 | head -3)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); console.log\\(Object.keys\\(c\\).filter\\(k => /fade|scale|collapse|slide|transition/i.test\\(k\\)\\).join\\(', '\\)\\)\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); const keys = Object.keys\\(c\\); console.log\\('Container:', keys.includes\\('Container'\\)\\); console.log\\('Tag:', keys.includes\\('Tag'\\)\\); console.log\\('Badge:', keys.includes\\('Badge'\\)\\); console.log\\('Progress:', keys.includes\\('Progress'\\)\\); console.log\\('Heading:', keys.includes\\('Heading'\\)\\); console.log\\('Input:', keys.includes\\('Input'\\)\\); console.log\\('Button:', keys.includes\\('Button'\\)\\); console.log\\('extendTheme:', keys.includes\\('extendTheme'\\)\\);\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); const keys = Object.keys\\(c\\).filter\\(k => /theme|provider|system|create/i.test\\(k\\)\\); console.log\\(keys.join\\('\\\\n'\\)\\)\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); console.log\\('createSystem:', typeof c.createSystem\\); console.log\\('defaultSystem:', typeof c.defaultSystem\\); console.log\\('ChakraProvider:', typeof c.ChakraProvider\\);\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); const keys = Object.keys\\(c\\).filter\\(k => /Grid|Flex|Tag|Progress|Badge/i.test\\(k\\) && !/Provider|Props|Context|Style/.test\\(k\\)\\); console.log\\(keys.join\\('\\\\n'\\)\\)\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); const keys = Object.keys\\(c\\).filter\\(k => ['Grid','Flex','Tag','Progress','Badge','ProgressRoot','ProgressTrack','ProgressRange','TagRoot','TagLabel','GridItem','SimpleGrid'].includes\\(k\\)\\); console.log\\(keys.join\\('\\\\n'\\)\\)\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && node -e \"const c = require\\('@chakra-ui/react'\\); console.log\\('defineConfig:', typeof c.defineConfig\\); console.log\\('defineSystem:', typeof c.defineSystem\\)\")",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts start 2>&1)",
+      "Bash(netstat -ano | grep \":3000\" | head -5)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts build 2>&1 | tail -5)",
+      "Bash(cd \"C:/Users/mario/source/repos/article/PackTrack/packtrack-ui\" && npx react-scripts build 2>&1 | tail -10)"
+    ]
+  }
+}
